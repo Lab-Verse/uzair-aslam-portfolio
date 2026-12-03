@@ -2,7 +2,7 @@
 
 A React and TypeScript portfolio for a network engineer and technical project manager. The site covers service-provider networking, two infrastructure projects, experience, education, and certifications.
 
-[View the live portfolio](https://uzair-aslam-portfolio.colorfulhumor16.chatgpt.site/)
+[View the live portfolio](https://lab-verse.github.io/uzair-aslam-portfolio/)
 
 ## Run on Windows
 
